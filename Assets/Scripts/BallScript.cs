@@ -11,7 +11,7 @@ public class BallScript : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody>();
-        ThrowBall();
+        //ThrowBall();
     }
 
     public void ThrowBall()
